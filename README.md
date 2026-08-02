@@ -13,3 +13,4 @@ One branch per plugin release, matching the version in the plugin's `manifest.ym
 | File | Description |
 |---|---|
 | [`Massing/quick_start.ghx`](Massing/quick_start.ghx) | Minimal Massing Generator setup: boundary, building configs, and metrics wired up. |
+| [`Massing/dataset_export.ghx`](Massing/dataset_export.ghx) | Dataset-ready massing setup with morphology metrics and the versioned JSON case manifest wired to panels. Right-click the manifest panel and use **Stream Contents** to write one sidecar file per case. |
