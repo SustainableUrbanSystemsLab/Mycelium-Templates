@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/logo.png" alt="Mycelium logo" width="140"/>
+</p>
+
 # Mycelium-Templates
 
 Example Grasshopper definitions for the [Mycelium](https://github.com/MyceliumGH-Dev/Mycelium)
