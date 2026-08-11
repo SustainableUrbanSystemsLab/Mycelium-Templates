@@ -147,7 +147,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Tree density percentage (0-100%). 100% = maximum density (1 tree per 25mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">d2a9b63a-0371-4fa3-bda0-9ac383f3df2a</item>
                         <item name="Name" type_name="gh_string" type_code="10">TreeDensity</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">TreeDensity</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">TDens</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">580e68f6-69ed-4e6a-8ada-73c6df18659a</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -194,7 +194,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum tree diameter in meters</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">83b7b0c5-6be1-43d8-9a71-1f08657741f6</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDiameter</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDiameter</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinD</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">7c428c3b-94ee-4513-934a-61fd28f9ef5d</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -241,7 +241,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum tree diameter in meters</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">67f640c9-5c5d-4c49-8a18-2aecef8a393f</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDiameter</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDiameter</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MaxD</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">43c9d6f9-2b57-45b7-b4ab-984f35ec51b7</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -288,7 +288,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Generate trees in building courtyards</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ff20c180-fa8d-4c8b-a36c-0e5310d80357</item>
                         <item name="Name" type_name="gh_string" type_code="10">GenerateInCourtyards</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">GenerateInCourtyards</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Court</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">7eb73ebe-1bee-4f67-be40-927bf42a4f1a</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -2037,7 +2037,7 @@
             </chunk>
             <chunk name="Object" index="30">
               <items count="3">
-                <item name="GUID" type_name="gh_guid" type_code="9">20543b24-aa77-4377-b31b-a778c91cb192</item>
+                <item name="GUID" type_name="gh_guid" type_code="9">8dd5a26c-63f9-4e4f-9a7b-6c5b8d1e4f3a</item>
                 <item name="Lib" type_name="gh_guid" type_code="9">20543b24-aa77-4377-b31b-a778c91cb192</item>
                 <item name="Name" type_name="gh_string" type_code="10">Massing Generator</item>
               </items>
@@ -2070,7 +2070,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Parcel boundary curve (closed, planar)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">aa933bb2-947d-4faa-b903-d12dfb5343bf</item>
                         <item name="Name" type_name="gh_string" type_code="10">Boundary</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Boundary</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">B</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">5cd0b430-5061-431c-b4db-ba6a102e019d</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -2097,7 +2097,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Floor-to-floor height (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">16f8f070-90ad-45e3-b6f9-87e616e63b9f</item>
                         <item name="Name" type_name="gh_string" type_code="10">FloorHeight</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">FloorHeight</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">FH</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2143,7 +2143,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Subdivision recursion depth</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">114d6960-9393-4c14-b752-136530a1f3c6</item>
                         <item name="Name" type_name="gh_string" type_code="10">Divisions</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Divisions</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Div</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">8558c3b9-d827-4916-b33e-426ae3ff6652</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -2190,7 +2190,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Width of streets (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">f8e2f69f-6241-41f3-82f0-d0ed9e5cab3c</item>
                         <item name="Name" type_name="gh_string" type_code="10">StreetWidth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">StreetWidth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">SW</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">47ec7473-a44e-4049-ae38-b6ac8223bc88</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -2238,7 +2238,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">List of building configurations from Config components</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">7964affa-321e-4338-8584-0adebdefd870</item>
                         <item name="Name" type_name="gh_string" type_code="10">BuildingConfigs</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">BuildingConfigs</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Configs</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">true</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">da9d0a57-0865-42ac-b097-cfa742767ee2</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -2265,7 +2265,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Number of park parcels</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">fd17288b-9041-4b79-b554-8934218f697d</item>
                         <item name="Name" type_name="gh_string" type_code="10">NumParks</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">NumParks</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Parks</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">545dcada-6243-4fba-895a-a9e185d63b23</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -2312,7 +2312,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Generate individual floor slabs</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">b00434bf-cafb-4175-bf76-7fc473bb33b5</item>
                         <item name="Name" type_name="gh_string" type_code="10">GenerateFloorSlabs</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">GenerateFloorSlabs</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Slabs</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2432,7 +2432,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Horizontal analysis direction for directional frontal area density (lambda_f)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">30173c7e-b1f8-4cf3-b3a9-ddf7fd82316c</item>
                         <item name="Name" type_name="gh_string" type_code="10">AnalysisDirection</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">AnalysisDirection</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dir</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">true</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2454,7 +2454,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building footprint curves</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">6526fb02-538e-4cc2-87c0-5d81c1757512</item>
                         <item name="Name" type_name="gh_string" type_code="10">Footprints</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Footprints</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">F</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2481,7 +2481,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building mass geometry</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">f968b181-2be4-4f78-abe4-02ea94d8cd1b</item>
                         <item name="Name" type_name="gh_string" type_code="10">Masses</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Masses</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">M</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2508,7 +2508,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building heights</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">1a3f0edc-bd2a-4978-a04d-9ed242676c4b</item>
                         <item name="Name" type_name="gh_string" type_code="10">Heights</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Heights</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">H</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2535,7 +2535,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Street geometry</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">7185e9a4-2a60-4ed9-ae1f-a0968c914ab7</item>
                         <item name="Name" type_name="gh_string" type_code="10">Streets</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Streets</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Str</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2562,7 +2562,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Individual floor slabs</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">a782c903-e6b0-4665-a607-676761f6c377</item>
                         <item name="Name" type_name="gh_string" type_code="10">FloorSlabs</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">FloorSlabs</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">FS</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2589,7 +2589,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Park boundaries</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">50cc37d7-43c3-4a57-af5e-35982cdbb87f</item>
                         <item name="Name" type_name="gh_string" type_code="10">Parks</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Parks</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">P</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2616,7 +2616,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Courtyard boundaries (for tree generation)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">daf93a81-56c7-43e8-8b3f-4bf1b4e73fbf</item>
                         <item name="Name" type_name="gh_string" type_code="10">Courtyards</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Courtyards</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Court</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2643,7 +2643,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Tree spheres</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">a6236910-5c29-43e2-93e7-f2b5d60fd667</item>
                         <item name="Name" type_name="gh_string" type_code="10">Trees</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Trees</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">T</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2670,7 +2670,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building parcel boundaries</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">e3755494-2990-4d32-8ec4-c063600f07e8</item>
                         <item name="Name" type_name="gh_string" type_code="10">Parcels</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Parcels</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Parc</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2696,7 +2696,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Area and unit metrics</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">6467aa8c-c403-4e90-9331-402485324353</item>
                         <item name="Name" type_name="gh_string" type_code="10">Metrics</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Metrics</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Met</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2722,7 +2722,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Urban morphology indicators including lambda_p, directional lambda_f, open/park ratios, and height statistics</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">101a999d-b07c-4cc3-b7e7-10c3fdb66520</item>
                         <item name="Name" type_name="gh_string" type_code="10">MorphologyMetrics</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Morphology</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Morph</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2748,7 +2748,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Versioned JSON case manifest containing inputs, provenance, counts, development metrics, and morphology metrics</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">39d97957-5ec3-4388-b5f4-9a8bb671bac5</item>
                         <item name="Name" type_name="gh_string" type_code="10">CaseManifest</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Case Manifest</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">JSON</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2807,7 +2807,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ebdc5211-569a-4aa6-9517-17cf9e2b3af4</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2853,7 +2853,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">b70ace84-8270-447d-8c8c-410a7687e801</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2899,7 +2899,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Corner radius for footprint</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">6fa61a49-2d2a-4b22-bbb3-d35b4525fab8</item>
                         <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">R</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2945,7 +2945,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum footprint area (mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">722a9dda-5c5f-4e41-b332-628ba2884fb4</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinArea</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinArea</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinA</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -2991,7 +2991,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">f327bd82-80c9-4716-b129-ce6931032345</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3037,7 +3037,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">36a7ab37-b12a-425c-9ecd-695fe2c2edc1</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3083,7 +3083,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ea48195b-c3c9-4d34-b471-5f96325fd067</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">cbfc94e7-0c2b-4f9b-ac8d-7fc4dec0efc0</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -3130,7 +3130,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">f21877ce-8345-4c4f-9eba-4a036d914c20</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">cbfc94e7-0c2b-4f9b-ac8d-7fc4dec0efc0</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -3177,7 +3177,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building configuration data</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">3e2e5eab-8049-42fb-9e4c-62f937654c5b</item>
                         <item name="Name" type_name="gh_string" type_code="10">Config</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Config</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Cfg</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3281,7 +3281,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">c5b89281-1024-4b8d-9d22-92775c53ae3b</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">bc897adb-1404-42db-ba1d-13afdfa582ba</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -3328,7 +3328,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">88712e5f-8747-4d86-b8fd-8aebec1dfe66</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">5af13f59-dc64-4fe5-8bcd-cdbd5a3474be</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -3375,7 +3375,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Corner radius for footprint</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">49c5a602-e3cb-422b-bc38-44161b018a61</item>
                         <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">R</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">f53c66c5-d0b1-40bd-891d-1ae28f9a586b</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -3422,7 +3422,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum footprint area (mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">e095a8d7-38bc-4490-bd7a-852c6784f6a9</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinArea</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinArea</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinA</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">bbd9c5b9-3c77-4ab6-a3df-8d42f88aaf96</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -3469,7 +3469,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">d08eef94-bb49-4cc7-820f-00609967b632</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3515,7 +3515,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">8780dff4-8a5a-4c52-b6e2-4e46d23a2914</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3561,7 +3561,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">dbde1cf2-cb9c-41e6-8564-28fcbdfc3384</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3607,7 +3607,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">c6d86b79-bde8-4f48-a14e-218c2880ccaa</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -3653,7 +3653,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building configuration data</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">3e291954-251a-4be8-9816-3b80c5331cac</item>
                         <item name="Name" type_name="gh_string" type_code="10">Config</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Config</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Cfg</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4050,7 +4050,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">a75b672c-b07c-4a06-91d5-0dec0b468a03</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4096,7 +4096,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">203e2aab-e27f-4a30-a9fe-5674a06e6481</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4142,7 +4142,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Corner radius for footprint</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">72584850-2dcf-44ec-b8f2-6ea16220d643</item>
                         <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">R</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4188,7 +4188,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum footprint area (mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ec6ed65a-03af-4e87-8b3e-a6197a13fec7</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinArea</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinArea</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinA</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4234,7 +4234,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">50a07228-eaff-47b5-a2d1-e4ea3f286439</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4280,7 +4280,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">e46a295d-262d-4eb7-843a-eea46eaf7f4e</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4326,7 +4326,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">94e50dc8-cbc9-4f88-a90a-7ba1f52f19b7</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4372,7 +4372,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">dfe220f2-aa67-4f6c-90f0-17965986d4db</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">0ce108ec-b210-487a-bbf8-5dd59b8f5aea</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -4419,7 +4419,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building configuration data</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">d29f6f07-3b82-475c-b708-a48061e0da55</item>
                         <item name="Name" type_name="gh_string" type_code="10">Config</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Config</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Cfg</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4523,7 +4523,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">24b87867-5dc9-43b3-bf7a-09bcd8cebbd8</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4569,7 +4569,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">389cf0b3-15fa-4d16-be72-5937966f1034</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4615,7 +4615,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Corner radius for footprint</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">56e804d1-02af-446a-b9fa-f5abe5df90a2</item>
                         <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">R</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">a3a3a847-701e-46b0-b69b-d1633b0c99db</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -4662,7 +4662,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum footprint area (mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">fd93bb5b-4d3c-49bc-8b1a-7d08ad175ff9</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinArea</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinArea</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinA</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4708,7 +4708,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">d78cbcfa-79d6-4357-b7a8-1cdc1752df54</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4754,7 +4754,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">14165687-0435-4219-9403-984e978793ec</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4800,7 +4800,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">d57afd25-b914-47ce-b3ff-ae8e575c2046</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -4846,7 +4846,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">2d97fddb-d1cf-432d-be8f-1edff46a3e25</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">ff168828-1a37-42f6-a182-561ee5763e73</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -4893,7 +4893,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building configuration data</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">9c6b47dd-63ab-46c2-b03e-e57518a5f0b2</item>
                         <item name="Name" type_name="gh_string" type_code="10">Config</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Config</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Cfg</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5139,7 +5139,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">68987e44-b266-4423-8e80-18d92b73849f</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">cadd0dc7-2405-479f-b74c-81271d4e321c</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -5186,7 +5186,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">34fd5749-9d46-4ebf-8324-3cf3f7adc61a</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">b5f04348-2f09-4f42-9d4e-42266b37529e</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -5233,7 +5233,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Corner radius for footprint</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">954899f7-2ffa-4d68-ae58-31068a458616</item>
                         <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">R</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5279,7 +5279,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum footprint area (mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">08eca829-04a7-4e50-9525-03bf39f51ede</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinArea</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinArea</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinA</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5325,7 +5325,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">6e049772-af82-48ba-a630-7a3df5c0ae8e</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5371,7 +5371,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">c939082b-2f20-468b-b7ff-38da4a4c0209</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5417,7 +5417,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">248777f2-3e61-4281-91fe-73af0d49f1cc</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5463,7 +5463,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">5d247f1b-0e92-4730-b7cb-77934b833c6a</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5509,7 +5509,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building configuration data</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ea678442-d651-4273-9480-e64e6462b1a6</item>
                         <item name="Name" type_name="gh_string" type_code="10">Config</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Config</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Cfg</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5658,7 +5658,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">69797f79-a6ec-4d8c-8bb2-85686b38f45b</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5704,7 +5704,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum floors</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">e0bc1bb3-241a-4d38-a455-a01f1dc1fef3</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxFloors</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxFloors</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Fmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5750,7 +5750,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Corner radius for footprint</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">6532e9ed-a4db-4d8f-a834-f569b7074067</item>
                         <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">R</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5796,7 +5796,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum footprint area (mÃ‚Â²)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">b8121087-81c0-4f22-8565-bc4911074c16</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinArea</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinArea</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">MinA</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5842,7 +5842,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ff31e5d6-0435-455e-b942-33fe18fd960b</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5888,7 +5888,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum setback distance (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ceeb51bd-6fd9-4140-928d-628d8b1d37da</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxSetback</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxSetback</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Smax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
@@ -5934,7 +5934,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Minimum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">1170f259-ec0f-456b-8896-aae9fa126eb0</item>
                         <item name="Name" type_name="gh_string" type_code="10">MinDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MinDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmin</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">fd4b917f-3268-4b82-92e0-de5fbd426fc5</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -5981,7 +5981,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Maximum building depth/width (m)</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">bc1305cc-6598-4ab0-9a42-8b1ec324d19d</item>
                         <item name="Name" type_name="gh_string" type_code="10">MaxDepth</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">MaxDepth</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Dmax</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="Source" index="0" type_name="gh_guid" type_code="9">fd4b917f-3268-4b82-92e0-de5fbd426fc5</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
@@ -6028,7 +6028,7 @@
                         <item name="Description" type_name="gh_string" type_code="10">Building configuration data</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">2d7069a9-0757-4c27-979d-12eaf87daa40</item>
                         <item name="Name" type_name="gh_string" type_code="10">Config</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Config</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Cfg</item>
                         <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                       </items>
