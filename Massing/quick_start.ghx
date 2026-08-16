@@ -4213,7 +4213,7 @@
                     <item name="RadialGridType" type_name="gh_int32" type_code="3">1</item>
                     <item name="StreetNetworkType" type_name="gh_int32" type_code="3">0</item>
                   </items>
-                  <chunks count="23">
+                  <chunks count="24">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
@@ -4637,6 +4637,32 @@
                               </chunks>
                             </chunk>
                           </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="param_input" index="10">
+                      <items count="6">
+                        <item name="Description" type_name="gh_string" type_code="10">Street network sub-option, e.g. "Orthogonal/Cerda" or "Fan Plan". Overrides the context-menu selection so a batch campaign can sweep the network families as an ordinary parameter. Leave empty to use the menu selection.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">7f3c1d2a-9b64-4e58-8c1f-5a2d6e0b4f13</item>
+                        <item name="Name" type_name="gh_string" type_code="10">StreetNetwork</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Net</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>1565</X>
+                              <Y>513</Y>
+                              <W>44</W>
+                              <H>24</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>1587</X>
+                              <Y>525</Y>
+                            </item>
+                          </items>
                         </chunk>
                       </chunks>
                     </chunk>
